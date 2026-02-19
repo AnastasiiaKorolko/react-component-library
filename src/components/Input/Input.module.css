@@ -1,0 +1,29 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.input {
+  padding: 8px 32px 8px 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 200px;
+}
+.toggle, .clear {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.toggle {
+  right: 28px;
+}
+.clear {
+  right: 4px;
+}
+

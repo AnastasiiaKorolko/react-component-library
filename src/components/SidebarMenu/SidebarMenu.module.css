@@ -1,0 +1,25 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -4px 0 12px rgba(0,0,0,0.2);
+  transition: right 0.35s ease;
+  z-index: 1001;
+  padding: 16px;
+  border-radius: 0 0 0 12px;
+  overflow-y: auto;
+}
+.open { right: 0; }
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: 1000;
+}
+ul { list-style: none; padding-left: 0; }
+li { margin: 8px 0; font-weight: 500; }
+li ul { margin-left: 16px; font-weight: normal; }
+
